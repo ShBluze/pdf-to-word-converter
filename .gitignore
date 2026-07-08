@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+build/
+*.spec
+
+# Virtual environment
+venv/
+.env/
+
+# Wine files (for cross-compilation)
+wineprefix/
+squashfs-root/
+*.AppImage
+*.AppImage.zsync
+python-*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
